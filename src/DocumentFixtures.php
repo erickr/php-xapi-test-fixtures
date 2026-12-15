@@ -58,7 +58,7 @@ class DocumentFixtures
      *
      * @return ActivityProfileDocument
      */
-    public static function getActivityProfileDocument(DocumentData $documentData = null)
+    public static function getActivityProfileDocument(?DocumentData $documentData = null)
     {
         if (null === $documentData) {
             $documentData = static::getDocumentData();
@@ -77,7 +77,7 @@ class DocumentFixtures
      *
      * @return AgentProfileDocument
      */
-    public static function getAgentProfileDocument(DocumentData $documentData = null)
+    public static function getAgentProfileDocument(?DocumentData $documentData = null)
     {
         if (null === $documentData) {
             $documentData = static::getDocumentData();
@@ -94,7 +94,7 @@ class DocumentFixtures
      *
      * @return StateDocument
      */
-    public static function getStateDocument(DocumentData $documentData = null)
+    public static function getStateDocument(?DocumentData $documentData = null)
     {
         if (null === $documentData) {
             $documentData = static::getDocumentData();

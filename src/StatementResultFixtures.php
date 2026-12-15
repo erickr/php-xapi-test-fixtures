@@ -35,7 +35,7 @@ class StatementResultFixtures
      *
      * @return StatementResult
      */
-    public static function getStatementResult(IRL $urlPath = null)
+    public static function getStatementResult(?IRL $urlPath = null)
     {
         $statement1 = StatementFixtures::getMinimalStatement();
 

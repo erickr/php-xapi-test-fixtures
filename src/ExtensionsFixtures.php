@@ -21,7 +21,7 @@ class ExtensionsFixtures
     public static function getTypicalExtensions()
     {
         $extensions = new \SplObjectStorage();
-        $extensions->attach(IRI::fromString('http://id.tincanapi.com/extension/topic'), 'Conformance Testing');
+        $extensions->offsetSet(IRI::fromString('http://id.tincanapi.com/extension/topic'), 'Conformance Testing');
 
         return new Extensions($extensions);
     }
@@ -29,7 +29,7 @@ class ExtensionsFixtures
     public static function getWithObjectValueExtensions()
     {
         $extensions = new \SplObjectStorage();
-        $extensions->attach(IRI::fromString('http://id.tincanapi.com/extension/color'), array(
+        $extensions->offsetSet(IRI::fromString('http://id.tincanapi.com/extension/color'), array(
             'model' => 'RGB',
             'value' => '#FFFFFF',
         ));
@@ -40,7 +40,7 @@ class ExtensionsFixtures
     public static function getWithIntegerValueExtensions()
     {
         $extensions = new \SplObjectStorage();
-        $extensions->attach(IRI::fromString('http://id.tincanapi.com/extension/starting-position'), 1);
+        $extensions->offsetSet(IRI::fromString('http://id.tincanapi.com/extension/starting-position'), 1);
 
         return new Extensions($extensions);
     }
@@ -48,12 +48,12 @@ class ExtensionsFixtures
     public static function getMultiplePairsExtensions()
     {
         $extensions = new \SplObjectStorage();
-        $extensions->attach(IRI::fromString('http://id.tincanapi.com/extension/topic'), 'Conformance Testing');
-        $extensions->attach(IRI::fromString('http://id.tincanapi.com/extension/color'), array(
+        $extensions->offsetSet(IRI::fromString('http://id.tincanapi.com/extension/topic'), 'Conformance Testing');
+        $extensions->offsetSet(IRI::fromString('http://id.tincanapi.com/extension/color'), array(
             'model' => 'RGB',
             'value' => '#FFFFFF',
         ));
-        $extensions->attach(IRI::fromString('http://id.tincanapi.com/extension/starting-position'), 1);
+        $extensions->offsetSet(IRI::fromString('http://id.tincanapi.com/extension/starting-position'), 1);
 
         return new Extensions($extensions);
     }
