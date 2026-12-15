@@ -1,5 +1,10 @@
 <?php
 
+// turn every notice and deprecation into a failure
+set_error_handler(static function (int $type, string $message, string $file, int $line): bool {
+    throw new ErrorException($message, 0, $type, $file, $line);
+});
+
 include __DIR__.'/vendor/autoload.php';
 
 $status = 0;
